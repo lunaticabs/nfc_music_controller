@@ -1,0 +1,10 @@
+[package]
+name = "nfc_music_controller"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+rumqttc = "0.24"
+tokio = { version = "1", features = ["full"] }
+rodio = "0.19"
+indicatif = "0.17"
